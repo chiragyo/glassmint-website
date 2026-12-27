@@ -1,0 +1,15 @@
+{
+  "name": "glassmint-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website and guides for Glassmint, liquid glass widgets for Android.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node check.mjs",
+    "release": "node build.mjs && node check.mjs --release",
+    "deploy": "./deploy.sh",
+    "serve": "node serve.mjs"
+  }
+}

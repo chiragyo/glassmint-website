@@ -1,0 +1,9 @@
+{
+  "siteUrl": "https://chiragyo.github.io/glassmint-website",
+  "play": {
+    "live": false,
+    "url": "https://play.google.com/store/apps/details?id=app.glassmint.liquid.glass.widgets"
+  },
+  "app": { "version": "3.3.1", "minAndroid": "8.0" },
+  "legal": { "developerName": "", "contactEmail": "", "effectiveDate": "" }
+}
