@@ -15,6 +15,7 @@
 - [Home](https://chiragyo.github.io/glassmint-website/)
 - [All 150 widgets](https://chiragyo.github.io/glassmint-website/widgets/)
 - [Privacy](https://chiragyo.github.io/glassmint-website/privacy/)
+- [Terms of use](https://chiragyo.github.io/glassmint-website/terms/)
 
 ## Liquid glass
 
