@@ -1,0 +1,57 @@
+# Glassmint
+
+> Glassmint is an Android app with 150 ready-made liquid glass home screen widgets. Each one shows the part of your wallpaper behind it, blurred and bent at the edge like glass.
+
+- Works on Android 8.0 and later. Home screen only, not the lock screen.
+- 150 widget designs in 12 categories: clocks, analog dials, quick controls, shortcuts, calendar, weather, planning, habits, battery and phone, music and photos, money, dashboards.
+- Free version: 96 widgets, 4 glass styles, 4 Sets and 8 wallpapers, with ads inside the app and never on widgets.
+- Glassmint Pro: all 150 widgets, 12 glass styles, 8 Sets, 18 wallpapers, any accent colour and no ads. Yearly plan or one payment.
+- No account, accessibility service, location permission or all-files access.
+- Weather uses a city you choose. Calendar and music access are optional.
+- Independent app, not affiliated with Apple. Liquid glass describes the look of the widgets.
+
+## Pages
+
+- [Home](https://chiragyo.github.io/glassmint-website/)
+- [All 150 widgets](https://chiragyo.github.io/glassmint-website/widgets/)
+- [Privacy](https://chiragyo.github.io/glassmint-website/privacy/)
+
+## Liquid glass
+
+- [How liquid glass widgets work on Android](https://chiragyo.github.io/glassmint-website/blog/liquid-glass-widgets-android/): Android never shows a widget what is behind it. Here is how liquid glass widgets fake or rebuild the effect, and how to tell which kind you are getting.
+- [How to get the liquid glass look on Android](https://chiragyo.github.io/glassmint-website/blog/liquid-glass-on-android/): What you can change with widgets, wallpaper, icons and a launcher, what stays out of reach, and a 15 minute setup that does not replace your launcher.
+- [Liquid glass vs glassmorphism vs frosted glass](https://chiragyo.github.io/glassmint-website/blog/liquid-glass-vs-glassmorphism/): Three glass looks that get mixed up, how to tell them apart in a screenshot, and which one keeps your widgets readable.
+- [iOS widgets on Android: what is possible and what is not](https://chiragyo.github.io/glassmint-website/blog/ios-widgets-on-android/): You cannot install Apple's widgets on Android, but you can match their shapes, sizes and glass look. What to copy, what to skip and where Android does better.
+- [The best wallpaper for glass widgets](https://chiragyo.github.io/glassmint-website/blog/best-wallpaper-for-glass-widgets/): Glass only shows when there is something behind it to bend. Five traits to look for, a quick test for your own photos, and which glass style suits each picture.
+
+## Clocks and time
+
+- [Clock widgets with seconds on Android](https://chiragyo.github.io/glassmint-website/blog/clock-widget-with-seconds-android/): Why most clock widgets leave seconds out, how the ones that show them stay accurate, and what a ticking clock does to your battery.
+- [Flip clock widgets for Android](https://chiragyo.github.io/glassmint-website/blog/flip-clock-widget-android/): Where the flip clock look comes from, why the flip rarely animates on a home screen, and how to choose one that stays readable and on time.
+- [Analog clock widgets for Android](https://chiragyo.github.io/glassmint-website/blog/analog-clock-widget-android/): Analog dials suit a home screen better than you might expect. How to pick a face you can read, what size works, and why the hands stay accurate.
+- [How to change your clock widget on Android](https://chiragyo.github.io/glassmint-website/blog/change-clock-widget-style-android/): Change the font, colour, size or whole design of your home screen clock on Pixel, Samsung, Xiaomi and other Android phones, step by step.
+- [Year progress widgets for Android](https://chiragyo.github.io/glassmint-website/blog/year-progress-widget-android/): See how much of the year, month or day has passed. What the percentage means, which layout motivates instead of worrying you, and how to use it.
+- [Days since widgets: count up from any date](https://chiragyo.github.io/glassmint-website/blog/days-since-widget-android/): Count the days since a date that matters: an anniversary, a habit or the last oil change. How to set one up and which kind of counter to use.
+
+## Weather and calendar
+
+- [Weather widgets that work without your location](https://chiragyo.github.io/glassmint-website/blog/weather-widget-without-location/): You do not have to share your location to get a forecast. How to set a city by hand, what apps really send, and how to stop a widget from asking.
+- [Air quality widgets: reading AQI at a glance](https://chiragyo.github.io/glassmint-website/blog/air-quality-widget-android/): What the AQI number on your home screen means, what each colour tells you to do, and why two apps can show different values for the same city.
+- [UV index widgets: know when to cover up](https://chiragyo.github.io/glassmint-website/blog/uv-index-widget-android/): What UV 3, 6 or 8 means for your skin, why clouds fool people, and how to keep the number where you will see it before you go out.
+- [Month calendar widgets for Android](https://chiragyo.github.io/glassmint-website/blog/month-calendar-widget-android/): Month grid, week strip or agenda? What each calendar widget is good at, how much room it needs, and whether it needs access to your events.
+
+## Everyday tools
+
+- [Music widgets for Android that work with any player](https://chiragyo.github.io/glassmint-website/blog/music-widget-android/): How one widget can control Spotify, YouTube Music and podcasts, why it asks for notification access, and what to do when the buttons stop working.
+- [Control center widgets on Android](https://chiragyo.github.io/glassmint-website/blog/control-center-widget-android/): Put torch, volume and connection shortcuts on your home screen. Which switches a widget can really flip on modern Android, and which only open a panel.
+- [How to add a flashlight widget on Android](https://chiragyo.github.io/glassmint-website/blog/flashlight-widget-android/): Get a one-tap torch button on your home screen, plus three faster ways to reach the light that you may already have. No camera permission needed.
+- [To-do list widgets for Android](https://chiragyo.github.io/glassmint-website/blog/to-do-list-widget-android/): A full task app or a simple checklist? How to choose a to-do widget you will still look at next month, with three layouts that work.
+- [Pomodoro timer widgets for Android](https://chiragyo.github.io/glassmint-website/blog/pomodoro-widget-android/): Start a focus session from your home screen without opening an app that tempts you. How the method works and what to check in a timer widget.
+- [Water tracker widgets for Android](https://chiragyo.github.io/glassmint-website/blog/water-tracker-widget-android/): Log a glass of water with one tap on your home screen. How to choose a realistic goal, make the habit stick, and skip the apps that nag.
+- [Exchange rate widgets for Android](https://chiragyo.github.io/glassmint-website/blog/exchange-rate-widget-android/): Follow a currency from your home screen. Where the rates come from, why your bank shows a different one, and a quick way to convert prices abroad.
+
+## Fixes and permissions
+
+- [Clock widget not updating on Android: how to fix it](https://chiragyo.github.io/glassmint-website/blog/clock-widget-not-updating-android/): Your home screen clock is stuck or minutes behind. Why it happens and the fixes in the order most likely to work, for Samsung, Xiaomi, OnePlus and Pixel.
+- [The Alarms & reminders permission on Android, explained](https://chiragyo.github.io/glassmint-website/blog/alarms-and-reminders-permission-android/): What “Alarms & reminders” lets an app do, which apps have a good reason to ask, and how to turn it on or off on Pixel and Samsung phones.
+- [Widgets not showing up on Android: what to check](https://chiragyo.github.io/glassmint-website/blog/widgets-not-showing-android/): The app is installed but its widget is missing from the list, will not add or vanished after an update. Find your case and fix it.

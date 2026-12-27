@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weather Widget Without Location on Android | Glassmint</title>
+<meta name="description" content="You do not have to share your location to get a forecast. How to set a city by hand, what apps really send, and how to stop a widget from asking.">
+<link rel="canonical" href="https://chiragyo.github.io/glassmint-website/blog/weather-widget-without-location/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Glassmint">
+<meta property="og:title" content="Weather Widget Without Location on Android | Glassmint">
+<meta property="og:description" content="You do not have to share your location to get a forecast. How to set a city by hand, what apps really send, and how to stop a widget from asking.">
+<meta property="og:url" content="https://chiragyo.github.io/glassmint-website/blog/weather-widget-without-location/">
+<meta property="og:image" content="https://chiragyo.github.io/glassmint-website/assets/og/p-weather-widget-without-location.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Weather widgets that work without your location">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="theme-color" content="#0b0c11">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="Glassmint guides" href="../../blog/feed.xml">
+<link rel="preload" href="../../assets/fonts/outfit_semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter_regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Weather widgets that work without your location","description":"You do not have to share your location to get a forecast. How to set a city by hand, what apps really send, and how to stop a widget from asking.","image":"https://chiragyo.github.io/glassmint-website/assets/og/p-weather-widget-without-location.jpg","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","@id":"https://chiragyo.github.io/glassmint-website/#org","name":"Glassmint","url":"https://chiragyo.github.io/glassmint-website/","logo":"https://chiragyo.github.io/glassmint-website/assets/icon-512.png"},"publisher":{"@id":"https://chiragyo.github.io/glassmint-website/#org"},"mainEntityOfPage":"https://chiragyo.github.io/glassmint-website/blog/weather-widget-without-location/","wordCount":617,"keywords":"weather widget without location android","inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glassmint-website/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glassmint-website/blog/"},{"@type":"ListItem","position":3,"name":"Weather and calendar","item":"https://chiragyo.github.io/glassmint-website/blog/topic/weather-calendar/"},{"@type":"ListItem","position":4,"name":"Without location","item":"https://chiragyo.github.io/glassmint-website/blog/weather-widget-without-location/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a weather widget less accurate without location?","acceptedAnswer":{"@type":"Answer","text":"Not if you stay in the city you set. Forecasts cover areas of a few kilometres, so your exact address makes little difference in most places."}},{"@type":"Question","name":"Can I follow two cities?","acceptedAnswer":{"@type":"Answer","text":"If the app lets each widget have its own city, add two widgets. In Glassmint, a widget can use your default city or one of its own."}},{"@type":"Question","name":"Does approximate location solve the problem?","acceptedAnswer":{"@type":"Answer","text":"It helps. Since Android 12 you can share only an approximate area. Setting a city by hand shares even less, because it does not follow you."}}]}]}</script>
+</head>
+<body class="p-art">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../"><img src="../../favicon.svg" width="32" height="32" alt=""><span>Glassmint</span></a>
+<nav aria-label="Main" class="nav"><a href="../../widgets/">Widgets</a><a href="../../#sets">Sets</a><a href="../../#pro">Free and Pro</a><a href="../../blog/" aria-current="true">Guides</a></nav>
+<a class="btn btn-s" href="../../download/">Coming soon</a>
+<button class="menu" aria-expanded="false" aria-controls="mnav">Menu</button>
+</div><nav id="mnav" class="mnav" aria-label="Menu" hidden><a href="../../widgets/">Widgets</a><a href="../../#sets">Sets</a><a href="../../#pro">Free and Pro</a><a href="../../blog/">Guides</a></nav></header>
+<main id="main">
+<article class="art"><header class="art-h"><div class="art-bg" aria-hidden="true"><img src="../../assets/img/walls/tide.webp" width="360" height="800" alt="" fetchpriority="high" decoding="async"></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../blog/">Guides</a></li><li><a href="../../blog/topic/weather-calendar/">Weather and calendar</a></li><li><span aria-current="page">Without location</span></li></ol></nav><h1>Weather widgets that work without your location</h1><p class="meta">By the Glassmint team · <time datetime="2026-12-27">27 December 2026</time> · 3 min read</p></div></header>
+<div class="wrap art-in"><nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">On this page</h2><ol><li><a href="#what-a-forecast-really-needs">What a forecast really needs</a></li><li><a href="#how-to-switch-your-current-app-to-a-fixed-city">How to switch your current app to a fixed city</a></li><li><a href="#what-still-leaves-your-phone">What still leaves your phone</a></li><li><a href="#when-you-travel">When you travel</a></li><li><a href="#if-the-forecast-looks-old">If the forecast looks old</a></li><li><a href="#questions">Questions</a></li></ol></nav>
+<div class="prose"><div class="answer"><b>Short answer</b><p>A weather widget only needs a place, and you can type one in. Choose an app that lets you search for a city, set it, and deny location access. In Android Settings, open Apps, choose the weather app, then Permissions, Location, Don't allow. If the widget then stops working, that app requires location and you need another one.</p></div>
+<p>Weather is one of the most common reasons an app asks for your location, often “all the time”. For most people that is far more than a forecast needs. You are in the same city nearly every day of the year.</p>
+<h2 id="what-a-forecast-really-needs">What a forecast really needs</h2>
+<p>A weather service wants two numbers: latitude and longitude. Your phone can supply them continuously, or you can supply them once by choosing a city.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col"></th><th scope="col">Location access</th><th scope="col">City by hand</th></tr></thead><tbody><tr><th scope="row">Follows you when you travel</th><td>Yes</td><td>No, change it yourself</td></tr><tr><th scope="row">Works with GPS off</th><td>Sometimes</td><td>Yes</td></tr><tr><th scope="row">App learns your movements</th><td>It can</td><td>No</td></tr><tr><th scope="row">Battery</th><td>Small extra cost</td><td>None</td></tr></tbody></table></div>
+<p>If you cross the country every week, location is worth it. Otherwise it is a permission you grant for a problem you do not have.</p>
+<h2 id="how-to-switch-your-current-app-to-a-fixed-city">How to switch your current app to a fixed city</h2>
+<ol><li>Open the weather app and look for Places, Locations or a plus sign.</li><li>Add your city and make it the main or home location.</li><li>Open Android Settings, Apps, then the weather app.</li><li>Tap Permissions, Location, Don't allow.</li><li>Touch and hold the widget, open its settings if it has any, and select the city.</li></ol>
+<p>Samsung documents this for its own widget: touch and hold it, open Settings and <a href="https://www.samsung.com/ae/support/mobile-devices/how-to-set-the-weather-widget-location-on-your-galaxy-phone/" rel="noopener">choose a location you have added</a>. Some widgets go blank without location. That is the app's choice, not an Android rule.</p>
+<figure class="fig fig-w"><div class="fig-row"><img src="../../assets/img/w/wx_now.webp" width="340" height="340" alt="Now, a 2 by 2 glass widget" loading="lazy" decoding="async" class="w w2x2"><img src="../../assets/img/w/wx_hourly.webp" width="640" height="342" alt="Hourly, a 4 by 2 glass widget" loading="lazy" decoding="async" class="w w4x2"><img src="../../assets/img/w/wx_week.webp" width="640" height="640" alt="Week ahead, a 4 by 4 glass widget" loading="lazy" decoding="async" class="w w4x4"><img src="../../assets/img/w/wx_strip.webp" width="640" height="158" alt="Forecast strip, a 4 by 1 glass widget" loading="lazy" decoding="async" class="w w4x1"></div><figcaption>Now, the next hours, the week and a single line. All four can run on a city you typed once.</figcaption></figure>
+<aside class="inapp"><div><img src="../../assets/img/w/wx_now.webp" width="340" height="340" alt="Now, a 2 by 2 glass widget" loading="lazy" decoding="async" class="w w2x2"></div><div><p>Glassmint has no location permission at all, so it cannot ask. You search for a city once and every weather widget uses it.</p><a class="btn btn-m" href="../../download/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 3.3v17.4c0 .7.8 1.1 1.4.7l14-8.7a.8.8 0 0 0 0-1.4l-14-8.7c-.6-.4-1.4 0-1.4.7Z"/></svg><span><b>Coming to Google Play</b><small>See what you need</small></span></a></div></aside>
+<h2 id="what-still-leaves-your-phone">What still leaves your phone</h2>
+<p>Being honest about this matters. Without location access, the app still sends the city's position to a weather service, and that service sees your internet address, as every website does. The difference is that the request says “the forecast for Leeds” and not “this phone is on this street at 8:40”.</p>
+<p>To check what an app shares, read the Data safety section on its Google Play page. Look for precise location, and whether it is shared for advertising.</p>
+<h2 id="when-you-travel">When you travel</h2>
+<p>A fixed city is wrong the moment you land somewhere else. Two habits help:</p>
+<ul><li><strong>Add a second widget for the trip.</strong> Set it to the destination before you leave and delete it afterwards.</li><li><strong>Rename nothing.</strong> Make sure the city name is visible on the widget. A forecast without a place name is how people pack for the wrong weather.</li></ul>
+<h2 id="if-the-forecast-looks-old">If the forecast looks old</h2>
+<p>Weather widgets refresh on a schedule, often about once an hour, and phones delay that to save power. Tap the widget to refresh it. If it is regularly hours behind, allow the app to run in the background. The steps for each brand are in <a href="../../blog/clock-widget-not-updating-android/">our guide to widgets that stop updating</a>.</p>
+<h2 id="questions">Questions</h2><div class="faq"><details><summary>Is a weather widget less accurate without location?</summary><p>Not if you stay in the city you set. Forecasts cover areas of a few kilometres, so your exact address makes little difference in most places.</p></details><details><summary>Can I follow two cities?</summary><p>If the app lets each widget have its own city, add two widgets. In Glassmint, a widget can use your default city or one of its own.</p></details><details><summary>Does approximate location solve the problem?</summary><p>It helps. Since Android 12 you can share only an approximate area. Setting a city by hand shares even less, because it does not follow you.</p></details></div>
+<section class="next"><h2>Read next</h2><ul><li><a href="../../blog/air-quality-widget-android/">Air quality widgets: reading AQI at a glance</a><span>What the AQI number on your home screen means, what each colour tells you to do, and why two apps can show different values for the same city.</span></li><li><a href="../../blog/uv-index-widget-android/">UV index widgets: know when to cover up</a><span>What UV 3, 6 or 8 means for your skin, why clouds fool people, and how to keep the number where you will see it before you go out.</span></li><li><a href="../../blog/alarms-and-reminders-permission-android/">The Alarms &amp; reminders permission on Android, explained</a><span>What “Alarms &amp; reminders” lets an app do, which apps have a good reason to ask, and how to turn it on or off on Pixel and Samsung phones.</span></li></ul></section></div></div></article>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-a"><a class="brand" href="../../"><img src="../../favicon.svg" width="32" height="32" alt=""><span>Glassmint</span></a><p>Liquid glass widgets for Android 8.0 and later.</p></div>
+<nav aria-label="Footer"><div><h2>App</h2><a href="../../widgets/">All widgets</a><a href="../../#styles">Glass styles</a><a href="../../#pro">Free and Pro</a><a href="../../download/">Download</a><a href="../../privacy/">Privacy</a></div>
+<div><h2>Guides</h2><a href="../../blog/topic/liquid-glass/">Liquid glass</a><a href="../../blog/topic/clocks/">Clocks and time</a><a href="../../blog/topic/weather-calendar/">Weather and calendar</a><a href="../../blog/topic/everyday/">Everyday tools</a><a href="../../blog/topic/fixes/">Fixes and permissions</a></div></nav>
+<p class="legal">Glassmint is an independent app and is not affiliated with Apple or Google. “Liquid glass” describes the look of its widgets. Google Play and Android are trademarks of Google LLC.</p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

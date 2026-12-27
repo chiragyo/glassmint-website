@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year Progress Widget for Android | Glassmint</title>
+<meta name="description" content="See how much of the year, month or day has passed. What the percentage means, which layout motivates instead of worrying you, and how to use it.">
+<link rel="canonical" href="https://chiragyo.github.io/glassmint-website/blog/year-progress-widget-android/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Glassmint">
+<meta property="og:title" content="Year Progress Widget for Android | Glassmint">
+<meta property="og:description" content="See how much of the year, month or day has passed. What the percentage means, which layout motivates instead of worrying you, and how to use it.">
+<meta property="og:url" content="https://chiragyo.github.io/glassmint-website/blog/year-progress-widget-android/">
+<meta property="og:image" content="https://chiragyo.github.io/glassmint-website/assets/og/p-year-progress-widget-android.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Year progress widgets for Android">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="theme-color" content="#0b0c11">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="Glassmint guides" href="../../blog/feed.xml">
+<link rel="preload" href="../../assets/fonts/outfit_semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter_regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Year progress widgets for Android","description":"See how much of the year, month or day has passed. What the percentage means, which layout motivates instead of worrying you, and how to use it.","image":"https://chiragyo.github.io/glassmint-website/assets/og/p-year-progress-widget-android.jpg","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","@id":"https://chiragyo.github.io/glassmint-website/#org","name":"Glassmint","url":"https://chiragyo.github.io/glassmint-website/","logo":"https://chiragyo.github.io/glassmint-website/assets/icon-512.png"},"publisher":{"@id":"https://chiragyo.github.io/glassmint-website/#org"},"mainEntityOfPage":"https://chiragyo.github.io/glassmint-website/blog/year-progress-widget-android/","wordCount":560,"keywords":"year progress widget android","inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chiragyo.github.io/glassmint-website/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://chiragyo.github.io/glassmint-website/blog/"},{"@type":"ListItem","position":3,"name":"Clocks and time","item":"https://chiragyo.github.io/glassmint-website/blog/topic/clocks/"},{"@type":"ListItem","position":4,"name":"Year progress","item":"https://chiragyo.github.io/glassmint-website/blog/year-progress-widget-android/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is year progress calculated?","acceptedAnswer":{"@type":"Answer","text":"Divide the day of the year by the number of days in the year. 1 July is day 182 of 365, so just under 50 percent has passed."}},{"@type":"Question","name":"Does the widget need internet?","acceptedAnswer":{"@type":"Answer","text":"No. It uses only your phone's date."}},{"@type":"Question","name":"Can I track a school year or project instead?","acceptedAnswer":{"@type":"Answer","text":"Not with a year widget, which is tied to the calendar year. Use a countdown to your end date."}}]}]}</script>
+</head>
+<body class="p-art">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../"><img src="../../favicon.svg" width="32" height="32" alt=""><span>Glassmint</span></a>
+<nav aria-label="Main" class="nav"><a href="../../widgets/">Widgets</a><a href="../../#sets">Sets</a><a href="../../#pro">Free and Pro</a><a href="../../blog/" aria-current="true">Guides</a></nav>
+<a class="btn btn-s" href="../../download/">Coming soon</a>
+<button class="menu" aria-expanded="false" aria-controls="mnav">Menu</button>
+</div><nav id="mnav" class="mnav" aria-label="Menu" hidden><a href="../../widgets/">Widgets</a><a href="../../#sets">Sets</a><a href="../../#pro">Free and Pro</a><a href="../../blog/">Guides</a></nav></header>
+<main id="main">
+<article class="art"><header class="art-h"><div class="art-bg" aria-hidden="true"><img src="../../assets/img/walls/ember.webp" width="360" height="800" alt="" fetchpriority="high" decoding="async"></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../blog/">Guides</a></li><li><a href="../../blog/topic/clocks/">Clocks and time</a></li><li><span aria-current="page">Year progress</span></li></ol></nav><h1>Year progress widgets for Android</h1><p class="meta">By the Glassmint team · <time datetime="2026-12-27">27 December 2026</time> · 3 min read</p></div></header>
+<div class="wrap art-in"><nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">On this page</h2><ol><li><a href="#what-the-number-means">What the number means</a></li><li><a href="#percent-bar-or-dots">Percent, bar or dots?</a></li><li><a href="#using-it-well">Using it well</a></li><li><a href="#if-it-makes-you-anxious">If it makes you anxious</a></li><li><a href="#when-the-number-looks-wrong">When the number looks wrong</a></li><li><a href="#questions">Questions</a></li></ol></nav>
+<div class="prose"><div class="answer"><b>Short answer</b><p>A year progress widget shows how much of the year has passed, as a percentage, a bar or a grid of dots. The number is the day of the year divided by 365, or 366 in a leap year. Day 100 is about 27 percent. The widget only needs to update once a day, so it uses almost no battery.</p></div>
+<p>A small bar that says 63 percent has a strange effect. It turns “sometime this year” into a real amount of time. That is why year progress posts are shared so widely, and why the idea works on a home screen.</p>
+<h2 id="what-the-number-means">What the number means</h2>
+<div class="table" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Date</th><th scope="col">Day of the year</th><th scope="col">Passed</th></tr></thead><tbody><tr><th scope="row">31 January</th><td>31</td><td>8%</td></tr><tr><th scope="row">10 April</th><td>100</td><td>27%</td></tr><tr><th scope="row">1 July</th><td>182</td><td>50%</td></tr><tr><th scope="row">30 September</th><td>273</td><td>75%</td></tr><tr><th scope="row">1 December</th><td>335</td><td>92%</td></tr></tbody></table></div>
+<p>One percent of a year is about three and a half days. So the number moves roughly twice a week, slow enough to ignore and quick enough to notice.</p>
+<h2 id="percent-bar-or-dots">Percent, bar or dots?</h2>
+<figure class="fig fig-w"><div class="fig-row"><img src="../../assets/img/w/plan_yeardots.webp" width="640" height="342" alt="Year in dots, a 4 by 2 glass widget" loading="lazy" decoding="async" class="w w4x2"><img src="../../assets/img/w/plan_yearbar.webp" width="640" height="158" alt="Year bar, a 4 by 1 glass widget" loading="lazy" decoding="async" class="w w4x1"><img src="../../assets/img/w/plan_progress.webp" width="640" height="342" alt="Time left, a 4 by 2 glass widget" loading="lazy" decoding="async" class="w w4x2"><img src="../../assets/img/w/plan_monthdots.webp" width="340" height="340" alt="Month in dots, a 2 by 2 glass widget" loading="lazy" decoding="async" class="w w2x2"></div><figcaption>The same idea in four layouts: every day as a dot, one percentage, four bars, or only this month.</figcaption></figure>
+<ul><li><strong>A percentage</strong> is exact and small. It fits in a slim row under a clock.</li><li><strong>A bar</strong> is quick to read but does not show days.</li><li><strong>Dots</strong> are the most honest. You see each day you have used and each one left. Some people love this, others find it heavy.</li><li><strong>Day, week, month and year together</strong> is the most practical. The top bar changes through the day, the last one barely moves.</li></ul>
+<aside class="inapp"><div><img src="../../assets/img/w/plan_yeardots.webp" width="640" height="342" alt="Year in dots, a 4 by 2 glass widget" loading="lazy" decoding="async" class="w w4x2"></div><div><p>Glassmint draws the year four ways: a slim percentage bar, 365 dots, the month in dots, and day, week, month and year together.</p><a class="btn btn-m" href="../../download/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 3.3v17.4c0 .7.8 1.1 1.4.7l14-8.7a.8.8 0 0 0 0-1.4l-14-8.7c-.6-.4-1.4 0-1.4.7Z"/></svg><span><b>Coming to Google Play</b><small>See what you need</small></span></a></div></aside>
+<h2 id="using-it-well">Using it well</h2>
+<p>A widget that only tells you time is running out will be deleted by February. Give it a job.</p>
+<ol><li><strong>Tie one goal to it.</strong> If you plan to read 20 books, you should be at 10 when the bar shows 50 percent.</li><li><strong>Review at each quarter.</strong> Use 25, 50 and 75 percent as prompts to look at your plans.</li><li><strong>Switch to the month if the year feels too large.</strong> Thirty dots are easier to act on.</li><li><strong>Pair it with a list.</strong> Progress above, <a href="../../blog/to-do-list-widget-android/">three tasks for today</a> below.</li></ol>
+<h2 id="if-it-makes-you-anxious">If it makes you anxious</h2>
+<p>This is common and worth taking seriously. A grid of used-up days can feel like pressure. Try counting up instead. A <a href="../../blog/days-since-widget-android/">days since widget</a> shows what you have built, such as 40 days of running, and the number only ever grows in your favour.</p>
+<h2 id="when-the-number-looks-wrong">When the number looks wrong</h2>
+<ul><li><strong>It is one day behind.</strong> The widget has not redrawn since midnight. Open the app once, or check that it may run in the background.</li><li><strong>It differs from another app by a percent.</strong> One counts today as already used, the other does not. Both are fine.</li><li><strong>It jumped after a trip.</strong> You crossed the date line or a time zone, and the widget followed your phone.</li></ul>
+<h2 id="questions">Questions</h2><div class="faq"><details><summary>How is year progress calculated?</summary><p>Divide the day of the year by the number of days in the year. 1 July is day 182 of 365, so just under 50 percent has passed.</p></details><details><summary>Does the widget need internet?</summary><p>No. It uses only your phone's date.</p></details><details><summary>Can I track a school year or project instead?</summary><p>Not with a year widget, which is tied to the calendar year. Use a countdown to your end date.</p></details></div>
+<section class="next"><h2>Read next</h2><ul><li><a href="../../blog/days-since-widget-android/">Days since widgets: count up from any date</a><span>Count the days since a date that matters: an anniversary, a habit or the last oil change. How to set one up and which kind of counter to use.</span></li><li><a href="../../blog/to-do-list-widget-android/">To-do list widgets for Android</a><span>A full task app or a simple checklist? How to choose a to-do widget you will still look at next month, with three layouts that work.</span></li><li><a href="../../blog/month-calendar-widget-android/">Month calendar widgets for Android</a><span>Month grid, week strip or agenda? What each calendar widget is good at, how much room it needs, and whether it needs access to your events.</span></li></ul></section></div></div></article>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-a"><a class="brand" href="../../"><img src="../../favicon.svg" width="32" height="32" alt=""><span>Glassmint</span></a><p>Liquid glass widgets for Android 8.0 and later.</p></div>
+<nav aria-label="Footer"><div><h2>App</h2><a href="../../widgets/">All widgets</a><a href="../../#styles">Glass styles</a><a href="../../#pro">Free and Pro</a><a href="../../download/">Download</a><a href="../../privacy/">Privacy</a></div>
+<div><h2>Guides</h2><a href="../../blog/topic/liquid-glass/">Liquid glass</a><a href="../../blog/topic/clocks/">Clocks and time</a><a href="../../blog/topic/weather-calendar/">Weather and calendar</a><a href="../../blog/topic/everyday/">Everyday tools</a><a href="../../blog/topic/fixes/">Fixes and permissions</a></div></nav>
+<p class="legal">Glassmint is an independent app and is not affiliated with Apple or Google. “Liquid glass” describes the look of its widgets. Google Play and Android are trademarks of Google LLC.</p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
