@@ -1,7 +1,7 @@
 // Builds src/ into dist/. No dependencies: node build.mjs
 import { readFileSync as read, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, existsSync, statSync, openSync, readSync, closeSync } from 'node:fs';
 import path from 'node:path';
-import { layout, home, widgetsPage, blogIndex, topicPage, articlePage, downloadPage, privacyPage, notFound } from './src/templates.mjs';
+import { layout, home, widgetsPage, blogIndex, topicPage, articlePage, downloadPage, privacyPage, termsPage, notFound } from './src/templates.mjs';
 import { markdown } from './src/markdown.mjs';
 
 const cfg = JSON.parse(read('site.config.json', 'utf8'));
@@ -57,6 +57,7 @@ emit('/', home(ctx));
 emit('/widgets/', widgetsPage(ctx));
 emit('/download/', downloadPage(ctx));
 emit('/privacy/', privacyPage(ctx));
+emit('/terms/', termsPage(ctx));
 emit('/blog/', blogIndex(ctx));
 for (const c of data.clusters) emit(`/blog/topic/${c.id}/`, topicPage(ctx, c));
 for (const p of posts) emit(`/blog/${p.slug}/`, articlePage(ctx, p));
@@ -66,6 +67,6 @@ const x = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 writeFileSync(`${dist}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p => `<url><loc>${cfg.siteUrl}${p.url}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync(`${dist}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
 writeFileSync(`${dist}/blog/feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Glassmint guides</title><link>${cfg.siteUrl}/blog/</link><description>${x(data.blogDescription)}</description><language>en</language><atom:link href="${cfg.siteUrl}/blog/feed.xml" rel="self" type="application/rss+xml"/>\n${posts.map(p => `<item><title>${x(p.title)}</title><link>${cfg.siteUrl}/blog/${p.slug}/</link><guid>${cfg.siteUrl}/blog/${p.slug}/</guid><pubDate>${new Date(p.date + 'T06:00:00Z').toUTCString()}</pubDate><description>${x(p.description)}</description></item>`).join('\n')}\n</channel></rss>\n`);
-writeFileSync(`${dist}/llms.txt`, `# Glassmint\n\n> ${data.entity}\n\n${data.facts.map(f => `- ${f}`).join('\n')}\n\n## Pages\n\n- [Home](${cfg.siteUrl}/)\n- [All 150 widgets](${cfg.siteUrl}/widgets/)\n- [Privacy](${cfg.siteUrl}/privacy/)\n\n${data.clusters.map(c => `## ${c.name}\n\n${posts.filter(p => p.cluster === c.id).map(p => `- [${p.title}](${cfg.siteUrl}/blog/${p.slug}/): ${p.description}`).join('\n')}`).join('\n\n')}\n`);
+writeFileSync(`${dist}/llms.txt`, `# Glassmint\n\n> ${data.entity}\n\n${data.facts.map(f => `- ${f}`).join('\n')}\n\n## Pages\n\n- [Home](${cfg.siteUrl}/)\n- [All 150 widgets](${cfg.siteUrl}/widgets/)\n- [Privacy](${cfg.siteUrl}/privacy/)\n- [Terms of use](${cfg.siteUrl}/terms/)\n\n${data.clusters.map(c => `## ${c.name}\n\n${posts.filter(p => p.cluster === c.id).map(p => `- [${p.title}](${cfg.siteUrl}/blog/${p.slug}/): ${p.description}`).join('\n')}`).join('\n\n')}\n`);
 const bytes = d => readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? bytes(`${d}/${e.name}`) : statSync(`${d}/${e.name}`).size), 0);
 console.log(`Built ${pages.length} pages, ${posts.length} articles, ${(bytes(dist) / 1048576).toFixed(1)} MB in ${dist}/`);

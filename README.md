@@ -17,7 +17,7 @@ The landing page, widget gallery and 25 guides for Glassmint. Plain HTML, CSS an
 Everything is in `site.config.json`.
 
 1. `siteUrl`: the final address, without a slash at the end. Canonicals, the sitemap and share images use it.
-2. `legal`: developer name, contact email and date. The privacy page is hidden from search engines until all three are filled in.
+2. `legal`: developer name, contact email and date. The privacy and terms pages are hidden from search engines until all three are filled in.
 3. After the first deploy, choose the `gh-pages` branch under Settings, Pages in the GitHub repository.
 
 On GitHub Pages under a subfolder, search engines do not read `robots.txt`, because they only look for it at the root of a domain. Submit `sitemap.xml` in Search Console yourself. With a custom domain it works as normal.
