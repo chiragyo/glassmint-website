@@ -223,7 +223,7 @@ ${live ? cta(ctx, 'download') : `<p class="note">Please do not install a file na
 
 export function privacyPage(ctx) {
   const { developerName: n, contactEmail: e, effectiveDate: d } = ctx.cfg.legal, gap = t => `<mark data-todo>${t}</mark>`, list = [['Home', '/'], ['Privacy', '/privacy/']];
-  const main = `<div class="wrap page narrow prose">${crumbs(list)}<h1>Privacy policy</h1><p>Effective ${d ? esc(d) : gap('[date]')}. Glassmint: Glass Widgets is made by ${n ? esc(n) : gap('[developer name]')}. Contact: ${e ? `<a href="mailto:${esc(e)}">${esc(e)}</a>` : gap('[contact email]')}.</p>
+  const main = `<div class="wrap page narrow prose">${crumbs(list)}<h1>Privacy policy</h1><p>Effective ${d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : gap('[date]')}. Glassmint: Glass Widgets is made by ${n ? esc(n) : gap('[developer name]')}. Contact: ${e ? `<a href="mailto:${esc(e)}">${esc(e)}</a>` : gap('[contact email]')}.</p>
 <h2>What stays on your phone</h2><ul>
 <li><strong>Calendar.</strong> If you add a calendar widget and allow access, Glassmint reads your upcoming events to draw them. It does not change or upload them.</li>
 <li><strong>Music.</strong> If you allow notification access, Glassmint reads the title, artist and artwork of what is playing. It does not read other notifications' content or keep a history.</li>
