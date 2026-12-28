@@ -5,7 +5,7 @@
 - Works on Android 8.0 and later. Home screen only, not the lock screen.
 - 150 widget designs in 12 categories: clocks, analog dials, quick controls, shortcuts, calendar, weather, planning, habits, battery and phone, music and photos, money, dashboards.
 - Free version: 96 widgets, 4 glass styles, 4 Sets and 8 wallpapers, with ads inside the app and never on widgets.
-- Glassmint Pro: all 150 widgets, 12 glass styles, 8 Sets, 18 wallpapers, any accent colour and no ads. Yearly plan or one payment.
+- Glassmint Pro: all 150 widgets, 12 glass styles, 8 Sets, 18 wallpapers, any accent colour and no ads. Monthly plan, yearly plan or one payment.
 - No account, accessibility service, location permission or all-files access.
 - Weather uses a city you choose. Calendar and music access are optional.
 - Independent app, not affiliated with Apple. Liquid glass describes the look of the widgets.
